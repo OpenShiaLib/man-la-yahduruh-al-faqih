@@ -6,11 +6,8 @@ hero:
   title: "كتاب من لا يحضره الفقيه المجلد 1"
   tagline: "602 فصلاً · 2487 صفحة طباعية · 9519 حاشية"
   actions:
-    - text: تنزيل EPUB
-      link: https://github.com/OpenShiaLib/man-la-yahduruh-al-faqih/releases/latest/download/man-la-yahduruh-al-faqih-ar.epub
-      icon: download
-    - text: تنزيل PDF
-      link: https://github.com/OpenShiaLib/man-la-yahduruh-al-faqih/releases/latest/download/man-la-yahduruh-al-faqih-ar.pdf
+    - text: تنزيل المجلدات (ZIP)
+      link: https://github.com/OpenShiaLib/man-la-yahduruh-al-faqih/releases/latest/download/man-la-yahduruh-al-faqih-ar-volumes.zip
       icon: download
 ---
 
